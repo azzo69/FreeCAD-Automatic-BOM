@@ -23,7 +23,7 @@ Linux (not tested on Windows or macOS: the template path must be written in the 
 An assembly created with the built-in Assembly workbench, with materials assigned to the parts
 Your name set in FreeCAD: Edit > Preferences > General > Document > "Author Name"
 Quick installation
-Download this repository (Code > Download ZIP) and unzip it. Keep the Template folder wherever you like.
+Download this repository (Code > Download the latest zip from the Releases page) and unzip it. Keep the Template folder wherever you like.
 Open Bom_macro.py with a text editor and set TEMPLATE_PATH to your folder, for example: TEMPLATE_PATH = "/home/username/Template/Distinta00.FCStd"
 In FreeCAD open Macro > Macros..., click "Open Folder" next to the user macros location, and copy Bom_macro.py there.
 Quick usage
