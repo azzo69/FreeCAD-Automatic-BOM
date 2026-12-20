@@ -1,0 +1,7 @@
+Italiano:
+
+Template, cartigli, fogli SVG, distinta e istruzioni di questo pacchetto sono dedicati al pubblico dominio con CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). Puoi copiarli, modificarli e distribuirli, anche a scopo commerciale, senza chiedere permesso e senza citare l'autore. Autore: azzo69, 2026. Eccezione: il logo di FreeCAD resta di proprietà di FreeCAD e distribuito con la sua licenza; non è coperto da questa dedica.
+
+English:
+
+The templates, title blocks, SVG sheets, BOM spreadsheet and documentation in this package are dedicated to the public domain under CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). You may copy, modify and distribute them, even commercially, without asking permission and without attribution. Author: azzo69, 2026. Exception: the FreeCAD logo remains the property of FreeCAD and is distributed under its own license; it is not covered by this dedication.
